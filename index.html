@@ -27,11 +27,12 @@
   </head>
   <body>
     <h1>Nibble privacy policy</h1>
-    <p>Last updated 22 December 2026</p>
+    <p>Last updated 23 December 2026</p>
     <p>
       Nibble is a Chrome extension that limits time on websites you choose, counts short videos on YouTube and Instagram, and
-      hides parts of those two sites. Everything it knows stays on your computer. It has no account, no server, no analytics
-      and no ads, and it makes no network requests.
+      hides parts of those two sites. Everything it knows stays on your computer, unless you turn on <a href="#friends">Friends</a>.
+      Friends is off until you agree to it, and even then no website you visit is ever sent. There is no account, no analytics and
+      there are no ads.
     </p>
 
     <h2>What it handles</h2>
@@ -54,7 +55,7 @@
     <h2>What it saves on your computer</h2>
     <ul>
       <li>Your list of sites, what to hide, and any addresses you chose to always let through.</li>
-      <li>Your settings, your note to yourself, the name you give a focus session, and your cat: its name, its fish and when it last ate.</li>
+      <li>Your settings, your note to yourself, the name you give a focus session, and your cat: its name, its fish, when it last ate and what it wears.</li>
       <li>
         <b>The IDs of Shorts and Reels you opened today</b>, so that going back to one doesn't count twice. They are used for one
         day, which starts at 4 AM, and deleted when the next one starts. If Chrome is closed then, they go the next time it opens.
@@ -67,15 +68,63 @@
     </ul>
     <p>
       If you allow Nibble in Incognito windows, what happens there counts toward the same totals and is saved in the same place,
-      including the day's IDs and the site name of a running visit.
+      including the day's IDs and the site name of a running visit. If Friends is on, your friends see fish you catch and focus time you start
+      there like any other.
     </p>
     <p>
       When Nibble stops a page, Chrome may list the stopped page in your own browsing history, as it does for any page you visit.
       It stays there until you clear your history. Nibble cannot read your history.
     </p>
 
+    <h2 id="friends">Friends, if you turn it on</h2>
+    <p>
+      Friends lets you and people you choose see each other's cats. It is for people who are 16 or older. It is off until you press
+      “Agree and turn on Friends”, and while it is off Nibble makes no network requests at all. An Incognito window never makes any.
+    </p>
+    <p><b>What your friends see, and what is sent for that:</b></p>
+    <ul>
+      <li>your cat's name, whether it is grown up, and what it wears. Pick a name you don't mind them knowing;</li>
+      <li>how many fish you caught by focusing on each day of this week and the last;</li>
+      <li>while you focus, the time it ends;</li>
+      <li>when you say hi to one of them.</li>
+    </ul>
+    <p>
+      <b>What is never sent:</b> the sites on your list, pages you visit, Shorts or Reels you watch, your limits, your notes, and the
+      names you give focus sessions.
+    </p>
+    <p><b>What the server keeps, and for how long:</b></p>
+    <ul>
+      <li>
+        The list above and your friend code, encrypted (AES-256). The server holds the key, because it has to show your cat to your
+        friends. So the developer could technically read it, but nothing in Nibble does that.
+      </li>
+      <li>
+        A random number for you, which other random numbers are your friends, when you became friends and last said hi, and when your
+        Nibble last checked in. A scrambled copy of the secret that opens your card, which cannot be turned back into it.
+      </li>
+      <li>
+        No email address, no password and no real name. Your internet address reaches the server, as it does with any website. It is held
+        in memory for a short time to slow down anyone who tries too often, and is not written down.
+      </li>
+    </ul>
+    <p>
+      All of it is deleted from the server at once when you press “Turn off and delete”. If you remove Nibble without doing that, it is
+      deleted after 180 days without a word from your Nibble. Removing a friend removes you from their list too.
+    </p>
+    <p>
+      The server is run by the developer of Nibble on a rented machine and is only reached over an encrypted connection. You agree to all
+      this by turning Friends on, and take it back by turning it off. Everything Nibble does without friends works the same either way.
+    </p>
+    <p>
+      Opening an invite link shows a page from the same server with the code from the link. The page sets no cookies, and the visit is not
+      recorded.
+    </p>
+
     <h2>What it shares</h2>
-    <p>Nothing. No data is sent, sold or given to the developer or to anyone else.</p>
+    <p>
+      With friends you added, what is listed above. With anyone else, nothing. No data is sold, used for advertising or credit
+      decisions, or used for anything but showing you and your friends each other's cats.
+    </p>
     <p>
       The use of information received from Google APIs will adhere to the
       <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>,
@@ -83,7 +132,10 @@
     </p>
 
     <h2>How to delete it</h2>
-    <p>Remove Nibble from Chrome. Everything it saved goes with it.</p>
+    <p>
+      Remove Nibble from Chrome, and everything it saved on your computer goes with it. If Friends is on, turn it off first in Nibble's
+      settings, so the server forgets you at once.
+    </p>
 
     <h2>Changes and questions</h2>
     <p>
