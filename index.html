@@ -30,9 +30,9 @@
     <p>Last updated 23 December 2026</p>
     <p>
       Nibble is a Chrome extension that limits time on websites you choose, counts short videos on YouTube and Instagram, and
-      hides parts of those two sites. Everything it knows stays on your computer, unless you turn on <a href="#friends">Friends</a>.
-      Friends is off until you agree to it, and even then no website you visit is ever sent. There is no account, no analytics and
-      there are no ads.
+      hides parts of those two sites. Everything it knows about you stays on your computer, unless you turn on
+      <a href="#friends">Friends</a>. Friends is off until you agree to it, and even then no website you visit is ever sent. There is
+      no account, no analytics and there are no ads.
     </p>
 
     <h2>What it handles</h2>
@@ -60,6 +60,7 @@
         <b>The IDs of Shorts and Reels you opened today</b>, so that going back to one doesn't count twice. They are used for one
         day, which starts at 4 AM, and deleted when the next one starts. If Chrome is closed then, they go the next time it opens.
       </li>
+      <li>A list of well-known sites with their logos, and the logo of any other site on your list.</li>
       <li>Visits that are running or have just run out, with the site's name and time.</li>
       <li>
         Daily totals for up to 400 days: how often you were stopped, visits, minutes let through, minutes focused, minutes of
@@ -76,10 +77,29 @@
       It stays there until you clear your history. Nibble cannot read your history.
     </p>
 
+    <h2 id="online">When it goes online</h2>
+    <p>An Incognito window never does. Other windows do for these three things:</p>
+    <ul>
+      <li>
+        <b>The list of well-known sites.</b> When you open My sites in the settings, Nibble asks its own server for the newest names
+        and logos, once a day at most. Everybody gets the same list. Nothing about you or your sites goes along. The server counts
+        how often the list was asked for each day, for everybody together.
+      </li>
+      <li>
+        <b>The logo of a site it doesn't know.</b> Nibble gets it from that site, not from anyone else. It happens only for sites on
+        your list that you gave it access to, and without your cookies, so the site doesn't see who is signed in.
+      </li>
+      <li><b>Friends</b>, if you turn it on. See below.</li>
+    </ul>
+    <p>
+      Your internet address reaches the server and those sites, as it does with any website. Nibble's server holds it in memory for a
+      short time to slow down anyone who asks too often, and does not write it down.
+    </p>
+
     <h2 id="friends">Friends, if you turn it on</h2>
     <p>
       Friends lets you and people you choose see each other's cats. It is for people who are 16 or older. It is off until you press
-      “Agree and turn on Friends”, and while it is off Nibble makes no network requests at all. An Incognito window never makes any.
+      “Agree and turn on Friends”, and while it is off nothing about you is sent.
     </p>
     <p><b>What your friends see, and what is sent for that:</b></p>
     <ul>
@@ -103,8 +123,7 @@
         Nibble last checked in. A scrambled copy of the secret that opens your card, which cannot be turned back into it.
       </li>
       <li>
-        No email address, no password and no real name. Your internet address reaches the server, as it does with any website. It is held
-        in memory for a short time to slow down anyone who tries too often, and is not written down.
+        No email address, no password and no real name. How many people turned Friends on each day, as one number.
       </li>
     </ul>
     <p>
@@ -116,13 +135,13 @@
       this by turning Friends on, and take it back by turning it off. Everything Nibble does without friends works the same either way.
     </p>
     <p>
-      Opening an invite link shows a page from the same server with the code from the link. The page sets no cookies, and the visit is not
-      recorded.
+      Opening an invite link shows a page from the same server with the code from the link. The page sets no cookies. The server counts how
+      many invites were opened each day, and not who opened them or whose they were.
     </p>
 
     <h2>What it shares</h2>
     <p>
-      With friends you added, what is listed above. With anyone else, nothing. No data is sold, used for advertising or credit
+      With friends you added, what is listed above. With anyone else, nothing about you. No data is sold, used for advertising or credit
       decisions, or used for anything but showing you and your friends each other's cats.
     </p>
     <p>
