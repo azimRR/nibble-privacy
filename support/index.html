@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nibble Focus support</title>
+    <link rel="icon" href="../iphone/icon.png" />
+    <style>
+      :root { color-scheme: light dark; --paper: #fff; --ink: #1b243f; --soft: #55607d; --line: #e4e7f0; --card: #f6f7fb; --sun: #ffc526; --link: #8a5c00 }
+      @media (prefers-color-scheme: dark) { :root { --paper: #131c24; --ink: #f1f4f8; --soft: #a9b4c4; --line: #2b3843; --card: #1b262f; --link: #ffd257 } }
+      * { box-sizing: border-box }
+      body { margin: 0; background: var(--paper); color: var(--ink); font: 500 1.0625rem/1.6 ui-rounded, "SF Pro Rounded", system-ui, sans-serif }
+      header { background: var(--sun); color: #1b243f; padding: 3rem 0 2.5rem }
+      header div, main { width: min(42rem, 100% - 3rem); margin: 0 auto }
+      header img { display: block; width: 72px; height: 72px; border-radius: 17px; box-shadow: 0 6px 18px #1b243f33 }
+      h1 { margin: 1.25rem 0 0; font-size: clamp(1.9rem, 6vw, 2.6rem); line-height: 1.1; font-weight: 900; letter-spacing: -0.02em; text-wrap: balance }
+      header p { margin: 0.75rem 0 0; font-weight: 600; max-width: 34rem }
+      main { padding: 1rem 0 5rem }
+      h2 { margin: 2.5rem 0 0.5rem; font-size: 1.35rem; line-height: 1.25; font-weight: 800; letter-spacing: -0.01em }
+      li { margin-bottom: 0.5rem } a { color: var(--link); font-weight: 700 } small, .soft { color: var(--soft) }
+      .short { margin: 1.5rem 0 0; padding: 1.1rem 1.25rem 0.6rem 2.4rem; border: 2px solid var(--line); border-radius: 20px; background: var(--card); font-weight: 650 }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <img src="../iphone/icon.png" alt="" />
+        <h1>How can the cat help?</h1>
+        <p>Answers for Nibble Focus on your iPhone.</p>
+      </div>
+    </header>
+    <main>
+      <h2>Ask us</h2>
+      <p>Something doesn't work, or you have an idea? <a href="https://github.com/azimRR/nibble-privacy/issues/new">Write to us here</a>. Everyone can read it, so leave out anything private. Tell us which iPhone and which iOS you have, and what you tapped.</p>
+
+      <h2>An app doesn't close</h2>
+      <ul>
+        <li>In Nibble, open Apps and check that the app is in the list.</li>
+        <li>If you just had 5 or 15 minutes, it closes when they are over.</li>
+        <li>Open your iPhone's Settings, then Screen Time, and check that Nibble is allowed.</li>
+      </ul>
+
+      <h2>I tapped “Ask” and nothing happened</h2>
+      <p>On iOS versions before 26.5 an app can't open Nibble by itself, so you get a notification. Tap it. If none comes, allow notifications for Nibble in your iPhone's Settings.</p>
+
+      <h2>The report stays empty</h2>
+      <p>Open your iPhone's Settings, then Screen Time, and turn on “App &amp; Website Activity”. A new iPhone needs a day or two until there is something to see.</p>
+
+      <h2>I raised my limit and it's still the old one</h2>
+      <p>Stricter rules count at once. Looser ones wait until 4 AM, so that a weak moment can't undo your plan.</p>
+
+      <h2>I need an app right now</h2>
+      <p>Tap “It's an emergency” on the page of the closed app. You wait 30 seconds, and it opens for 5 minutes. You get one of these a day.</p>
+
+      <h2>Remove Nibble</h2>
+      <p>Tap “Erase everything” in Nibble's settings, under Privacy, or delete the app. All your apps are open again.</p>
+
+      <p><a href="../iphone/">Privacy policy</a></p>
+    </main>
+  </body>
+</html>
