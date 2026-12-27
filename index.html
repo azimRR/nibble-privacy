@@ -43,7 +43,21 @@
       <li>
         <b>YouTube, Instagram, Spotify, Yandex and Twitch pages, if you list them.</b> Nibble runs a small script there. It hides the
         parts you picked. On YouTube it presses autoplay off if you asked for that, on YouTube and Instagram it counts short videos,
-        and it times how long the Instagram home feed is open. It does not read messages, comments, names, or anything you type.
+        and it times how long the Instagram home feed is open. Next to a YouTube video, where you had the other videos hidden, a cat
+        takes a nap and wakes up when the video is over. Before Nibble closes the Instagram feed it checks whether a text box there is empty, so
+        that it never closes on something you are writing. It does not read messages, comments, names, or what you type.
+      </li>
+      <li>
+        <b>A site you let yourself into.</b> While your visit lasts, a small cat can come up in the corner of that page. It says when
+        your time is nearly up, and gives you more. It looks at the page's address and at whether something fills the screen, and
+        reads nothing on the page.
+      </li>
+      <li>
+        <b>A page where you press “Point at anything to hide it”.</b> This works on any site, once you allow Nibble there. While you
+        point, Nibble looks at what is under your pointer to find its edges. When you click something, it writes down how to find
+        that one thing again, and hides it. It does not read the rest of the page, or anything you type. On later visits a very
+        small script hides what you clicked and does nothing else. If you click nothing on a site that isn't on your list, Nibble
+        gives the access back as soon as you are done.
       </li>
       <li>
         <b>Addresses of all pages, if you turn on “Block 18+ sites”.</b> Such a site can be anywhere, so Chrome asks whether Nibble may
@@ -54,26 +68,48 @@
         <b>The page you are on when you click the toolbar button.</b> Nibble reads its site name so it can offer to guard that
         site. Nothing is saved unless you accept.
       </li>
+      <li>
+        <b>Which site is in front, if you turn on “Count my time”.</b> It is off until you do. Chrome then lets Nibble see the
+        addresses of your tabs and calls that “Read your browsing history”. From each address Nibble keeps only the name of the site,
+        and how long it was in front. It also asks Chrome whether the computer is in use, so that an empty chair isn't counted, and
+        which sites you open most, so that it can ask you about those first. That list is not saved. It also shows the logos that
+        Chrome already keeps for the sites you visit. Chrome calls that “Read the icons of the websites you visit”, and nothing is
+        sent for it. Incognito windows and 18+ sites are left out.
+      </li>
+      <li>
+        <b>The sites you open most, if you press “Show the sites I open most” during setup.</b> Nibble looks at Chrome's list once,
+        shows what it found, and gives the permission back. Only what you pick is saved.
+      </li>
     </ul>
 
     <h2>What it saves on your computer</h2>
     <ul>
       <li>Your list of sites, what to hide, and any addresses you chose to always let through.</li>
-      <li>Your settings, your note to yourself, the name you give a focus session, and your cat: its name, its fish and when it last ate.</li>
       <li>
-        If you use Prayer and fasting: the city you picked from a list, which prayers close your sites, the ones you marked as prayed
-        in the last few days, and whether you are fasting. Nibble never asks Chrome where you are. It works out the prayer times itself, and none of
-        this is ever sent.
+        What you hid by pointing at it: the name of the site, how to find that thing on its pages, and the first few words on it, so
+        that you know it in the list. How to find it can be its name in the page, its place, or the address it leads to. When you
+        take it back, all of that is deleted. In an Incognito window nothing new is written down for sites that aren't on your list.
       </li>
+      <li>Your settings, your note to yourself, the name you give a focus session, and your cat: its name, its fish and when it last ate.</li>
       <li>
         <b>The IDs of Shorts and Reels you opened today</b>, so that going back to one doesn't count twice. They are used for one
         day, which starts at 4 AM, and deleted when the next one starts. If Chrome is closed then, they go the next time it opens.
       </li>
+      <li>
+        <b>If you turned on “Count my time”:</b> the name of each site, its minutes a day for four weeks, and what you said it is to you:
+        for work, good for you, a bit of both, or something that eats your time. Never which pages you opened. “Stop counting and forget it all” on the My time page deletes this at once and gives
+        the permission back.
+      </li>
       <li>A list of well-known sites with their logos, and the logo of any other site on your list.</li>
-      <li>Visits that are running or have just run out, with the site's name and time.</li>
+      <li>
+        Visits that are running or have just run out, with the site's name and time, and <b>what you said you came for</b>. If you
+        wrote that in your own words, they are deleted about five minutes after the visit, or the next time Chrome opens. In an
+        Incognito window your own words are not written down at all.
+      </li>
       <li>
         Daily totals for up to 400 days: how often you were stopped, visits, minutes let through, minutes focused, minutes of
-        Instagram feed, short videos and fish. These totals do not say what you watched.
+        Instagram feed, short videos, fish, and how often you picked each kind of reason, like “Reply to someone”. For today also
+        the minutes of your visits to each site on your list. These totals do not say what you watched.
       </li>
     </ul>
     <p>
@@ -82,7 +118,7 @@
     </p>
     <p>
       When Nibble stops a page, Chrome may list the stopped page in your own browsing history, as it does for any page you visit.
-      It stays there until you clear your history. Nibble cannot read your history.
+      It stays there until you clear your history. Nibble can't open that list of pages.
     </p>
 
     <h2 id="online">When it goes online</h2>
